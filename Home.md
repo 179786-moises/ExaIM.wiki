@@ -39,7 +39,7 @@ Para hacerlo sigue los siguientes pasos:
 
 6. Por último, haz click en el botón de _preview _ y si te gusta todo dale click al botón de _save page._
 ![g](https://github.com/179786-moises/ExaIM/blob/main/u.jpeg)
-# ----------------¡Felicidades!, lograste hacer tu primer archivo wiki.------------------
+# --¡Felicidades!, lograste hacer tu primer archivo wiki.--
 
 ## Bibliografía
 1. Holscher, E. (n.d.) “A beginner’s guide to writing documentation”. Write the Docs.
