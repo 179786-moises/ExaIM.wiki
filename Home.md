@@ -34,10 +34,10 @@ Para hacerlo sigue los siguientes pasos:
 4. Escoge la opción de _wiki_, después elige _create the first page._
 ![w](https://github.com/179786-moises/ExaIM/blob/main/wiki.jpeg)
 
-5. La primera sección, sirve para definir el tamaño y grosor de la letra; la segunda sección, nos ayuda si queremos hacer un hipervínculo o agregar una imagen; la tercera sección, nos ayuda para poder hacer uso de **negritas**, _itálicas _o para agregar un pedazo de `código`; la última sección, nos sirve para poner bullets y orden el en texto.
+5. La primera sección, sirve para definir el tamaño y grosor de la letra; la segunda sección, nos ayuda si queremos hacer un hipervínculo o agregar una imagen; la tercera sección, nos ayuda para poder hacer uso de **negritas**, _itálicas_ o para agregar un pedazo de `código`; la última sección, nos sirve para poner bullets y orden el en texto.
 ![as](https://github.com/179786-moises/ExaIM/blob/main/1.jpeg)
 
-6. Por último, haz click en el botón de _preview _ y si te gusta todo dale click al botón de _save page._
+6. Por último, haz click en el botón de _preview_ y si te gusta todo dale click al botón de _save page._
 ![g](https://github.com/179786-moises/ExaIM/blob/main/u.jpeg)
 # --¡Felicidades!, lograste hacer tu primer archivo wiki.--
 
